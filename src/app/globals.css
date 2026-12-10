@@ -44,9 +44,6 @@
 }
 html {
   scroll-behavior: smooth;
-  height: 100dvh;
-  width: 100dvw;
-
 }
 
 .dark {
@@ -88,7 +85,7 @@ html {
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans;
   }
 }
 

@@ -1,0 +1,48 @@
+# Vishal Vishwakarma | Frontend Engineer
+
+> Frontend Engineer | React, TypeScript, JavaScript | Production Applications, Architecture and Performance
+
+## Profile
+- **Name**: Vishal Vishwakarma
+- **Role**: Frontend Engineer (3+ years of production experience)
+- **Location**: Pune, Maharashtra, India
+- **Email**: vishal.easy11@gmail.com
+- **Portfolio**: https://vishal4real.netlify.app
+- **Resume PDF**: https://vishal4real.netlify.app/Vishal_Vishwakarma_Resume.pdf
+- **LinkedIn**: https://www.linkedin.com/in/vishalbuilds
+- **GitHub**: https://github.com/Vishal4real
+- **Education**: M.Sc. Computer Science, Savitribai Phule Pune University (2025), CGPA: 9.18 / 10
+
+## Core Technical Expertise
+- **Core Frontend**: React.js, TypeScript, JavaScript (ES6+), Next.js, React Native, HTML5, CSS3, Tailwind CSS, shadcn/ui
+- **State Management & Data**: TanStack Query, Redux Toolkit, Zustand, REST APIs, Mapbox GL JS
+- **Architecture & Performance**: Domain-Oriented Frontend Architecture, Code Splitting, Lazy Loading, List Virtualization, IndexedDB & LRU Caching, SSR / SSG / ISR, WCAG & ARIA Accessibility, Keyboard Navigation
+- **Backend & Cloud Tooling**: Node.js, Express.js, Amazon S3 (Multipart Uploads), Git, GitHub, Docker, Vercel
+
+## Primary Case Studies & Projects
+
+### Xiganto | Virtual Tour Platform (https://xiganto.com)
+- **Company**: Savitara Infotel (Nov 2025 – Present)
+- **Summary**: Re-engineered an AI-generated SaaS prototype into a production application with domain-oriented frontend architecture (UI, business logic, data access, and shared infrastructure).
+- **Engineering Highlights**:
+  - IndexedDB persistence with an LRU cache for cubemap asset reuse and bounded eviction.
+  - Amazon S3 multipart upload workflow with chunk handling, progress tracking, retries, and cancellation.
+  - WCAG accessibility compliance via semantic HTML, ARIA attributes, keyboard navigation, and reusable shadcn/ui interfaces.
+
+### Kshetram | Unified Town Planning Insights (https://kshetram.land)
+- **Company**: Savitara Infotel (Nov 2025 – Present)
+- **Summary**: Browser-based geospatial visualization and inspection interface for town-planning workflows.
+- **Engineering Highlights**:
+  - Mapbox GL JS integrated with vector-tile (PBF) services using `z/x/y` endpoints.
+  - Responsive map and control layouts across desktop, tablet, and mobile viewports (React, Next.js, TypeScript, Tailwind CSS).
+  - TanStack Query managing server state, request lifecycles, loading states, and API error handling.
+
+### easy-rate-limiter | Express.js Rate Limiting Middleware
+- **Links**: https://www.npmjs.com/package/easy-rate-limiter | https://github.com/EasyBro-Tech/easy-rate-limiter
+- **Summary**: Configurable Express.js rate-limiting middleware published on npm using the Token Bucket algorithm with IP-based restrictions, custom `keyGenerator` support, and per-route policies.
+
+## Work Experience
+1. **Frontend Engineer, Savitara Infotel, Ahmedabad** (Nov 2025 – Present): Led frontend engineering for Kshetram and Xiganto.
+2. **Software Engineer, Techrigour IT Solutions Pvt. Ltd., Pune** (Jun 2024 – Oct 2025): Built a production Next.js admin platform supporting 3 applications and an integrated ticketing system (40% reduction in manual reporting effort), centralized state with Redux Toolkit, and optimized React Native FlatList rendering for 15K+ items.
+3. **Software Engineer (Freelance), Property Bazar+** (2024): Built responsive web interfaces and property listing workflows.
+4. **Web Development Intern, Pratibha College of Education** (Dec 2023 – May 2024): Built and launched 10+ responsive pages and a staff CMS portal reducing content update turnaround from days to minutes.

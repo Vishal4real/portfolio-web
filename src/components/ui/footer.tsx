@@ -31,29 +31,28 @@ export function Footer({
   copyright,
 }: FooterProps) {
   return (
-    <footer className="pb-6 pt-12 sm:pt-16 lg:pb-8 lg:pt-24">
-      <div className="px-4 sm:px-6 md:px-12 lg:px-20 xl:px-28 max-w-[1600px] mx-auto">
+    <footer className="pt-8 pb-8">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         {/* Brand and Social Links Section */}
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6 mb-6 sm:mb-8 w-full">
-          {/* Logo and Brand */}
+        <div className="mb-6 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
           <Link
             href="#home"
-            className="flex items-center gap-x-2 flex-shrink-0"
+            className="flex shrink-0 items-center gap-x-2.5 text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 rounded-md"
             aria-label={brandName}
           >
             {logo}
-            <span className="font-bold text-lg sm:text-xl truncate">{brandName}</span>
+            <span className="text-base font-semibold sm:text-lg">
+              {brandName}
+            </span>
           </Link>
 
-          {/* Social Links */}
-          <div className="flex flex-wrap gap-2 sm:gap-3">
-            {socialLinks.map((item, i) => (
+          <div className="flex flex-wrap gap-2.5">
+            {socialLinks.map((item) => (
               <Button
-                key={i}
-                aria-label={`${item.label} Social Link`}
+                key={item.label}
                 variant="secondary"
                 size="icon"
-                className="h-9 w-9 sm:h-10 sm:w-10 rounded-full flex items-center justify-center"
+                className="h-9 w-9 rounded-full"
                 asChild
               >
                 <a
@@ -70,29 +69,32 @@ export function Footer({
         </div>
 
         {/* Divider */}
-        <div className="border-t border-gray-700/50"></div>
+        <div className="border-t border-white/10" />
 
         {/* Bottom Links & Copyright */}
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mt-2 w-full">
-          {/* Navigation Links */}
-          <nav className="flex flex-wrap justify-center sm:justify-start gap-2 sm:gap-4 md:gap-6">
-            {mainLinks.map((link, i) => (
-              <Button key={i} variant={"link"} className="flex-shrink-0">
-                <Link
-                  href={link.href}
-                  className="text-xs sm:text-sm text-white underline-offset-4 hover:underline transition-all whitespace-nowrap"
-                >
-                  {link.label}
+        <div className="mt-4 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <nav
+            aria-label="Footer navigation"
+            className="flex flex-wrap items-center gap-2 sm:gap-4"
+          >
+            {mainLinks.map((navLink) => (
+              <Button
+                key={navLink.label}
+                variant="link"
+                asChild
+                className="h-auto px-2 py-1 text-zinc-300 hover:text-white"
+              >
+                <Link href={navLink.href} className="text-xs sm:text-sm">
+                  {navLink.label}
                 </Link>
               </Button>
             ))}
           </nav>
 
-          {/* Copyright Section */}
-          <div className="text-white/80 text-xs sm:text-sm text-center sm:text-left leading-6 space-y-1">
+          <div className="space-y-0.5 text-xs text-zinc-400 sm:text-right sm:text-sm">
             <div>{copyright.text}</div>
             {copyright.license && (
-              <div className="text-gray-400">{copyright.license}</div>
+              <div className="text-zinc-500">{copyright.license}</div>
             )}
           </div>
         </div>

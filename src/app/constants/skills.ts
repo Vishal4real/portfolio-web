@@ -1,79 +1,87 @@
 import {
-  SiJavascript,
-  SiTypescript,
-  SiReact,
-  SiRedux,
-  SiNextdotjs,
-  SiTailwindcss,
-  SiReactquery,
-  SiMongodb,
-  SiPostman,
-  SiNodedotjs,
-  SiExpress,
-  SiMongoose,
-  SiGraphql,
-  SiRedis,
-  SiHtml5,
   SiCss3,
+  SiExpress,
   SiGit,
   SiGithub,
+  SiHtml5,
+  SiJavascript,
+  SiNextdotjs,
+  SiNodedotjs,
+  SiReact,
+  SiReactquery,
+  SiRedux,
   SiShadcnui,
-  SiSocketdotio,
+  SiTailwindcss,
+  SiTypescript,
   SiVercel,
-  SiFramer,
-  SiRender,
-  SiCypress,
 } from "react-icons/si";
+import {
+  Accessibility,
+  Boxes,
+  CloudUpload,
+  Container,
+  Database,
+  Gauge,
+  Globe,
+  HardDrive,
+  Keyboard,
+  Layers,
+  ListTree,
+  Map,
+  Server,
+  ShieldCheck,
+  Smartphone,
+  Split,
+  Workflow,
+} from "lucide-react";
 
-// Frontend skills
-export const frontendSkills = [
-  { id: 1, name: "JavaScript", icon: SiJavascript, color: "text-yellow-400" },
-  { id: 2, name: "TypeScript", icon: SiTypescript, color: "text-blue-600" },
-  { id: 4, name: "HTML", icon: SiHtml5, color: "text-orange-500" },
-  { id: 5, name: "CSS", icon: SiCss3, color: "text-blue-500" },
-  { id: 6, name: "React", icon: SiReact, color: "text-blue-500" },
-  { id: 7, name: "Redux Toolkit", icon: SiRedux, color: "text-purple-600" },
-  { id: 8, name: "Next.js", icon: SiNextdotjs, color: "text-white" },
-//   { id: 9, name: "Expo", icon: SiExpo, color: "text-white" },
-  {
-    id: 12,
-    name: "Tailwind CSS",
-    icon: SiTailwindcss,
-    color: "text-cyan-500",
-  },
-  { id: 13, name: "Framer Motion", icon: SiFramer, color: "text-[#800080]" },
-  { id: 16, name: "Shadcn UI", icon: SiShadcnui, color: "text-white" },
-  { id: 21, name: "React Query", icon: SiReactquery, color: "text-pink-500" },
+export interface SkillItem {
+  id: string;
+  name: string;
+  icon: React.ComponentType<{ className?: string }>;
+  color: string;
+}
+
+export const coreFrontendSkills: SkillItem[] = [
+  { id: "react", name: "React.js", icon: SiReact, color: "text-sky-400" },
+  { id: "ts", name: "TypeScript", icon: SiTypescript, color: "text-blue-400" },
+  { id: "js", name: "JavaScript (ES6+)", icon: SiJavascript, color: "text-yellow-400" },
+  { id: "nextjs", name: "Next.js", icon: SiNextdotjs, color: "text-white" },
+  { id: "rn", name: "React Native", icon: Smartphone, color: "text-cyan-400" },
+  { id: "tailwind", name: "Tailwind CSS", icon: SiTailwindcss, color: "text-cyan-400" },
+  { id: "shadcn", name: "shadcn/ui", icon: SiShadcnui, color: "text-white" },
+  { id: "html", name: "HTML5", icon: SiHtml5, color: "text-orange-400" },
+  { id: "css", name: "CSS3", icon: SiCss3, color: "text-blue-400" },
 ];
 
-// Backend skills
-export const backendSkills = [
-  { id: 10, name: "Node.js", icon: SiNodedotjs, color: "text-green-500" },
-  { id: 11, name: "Express.js", icon: SiExpress, color: "text-white" },
-//   { id: 18, name: "tRPC", icon: SiTrpc, color: "text-blue-400" },
-  {
-    id: 19,
-    name: "WebSockets",
-    icon: SiSocketdotio,
-    color: "text-green-400",
-  },
-  { id: 20, name: "GraphQL", icon: SiGraphql, color: "text-pink-500" },
-  { id: 22, name: "Mongoose", icon: SiMongoose, color: "text-red-600" },
-//   { id: 23, name: "Prisma", icon: SiPrisma, color: "text-white" },
-//   { id: 25, name: "Auth.js", icon: Shield, color: "text-gray-300" },
-  { id: 26, name: "MongoDB", icon: SiMongodb, color: "text-green-600" },
-//   { id: 27, name: "PostgreSQL", icon: SiPostgresql, color: "text-blue-700" },
-  { id: 28, name: "Redis", icon: SiRedis, color: "text-red-600" },
+export const stateAndDataSkills: SkillItem[] = [
+  { id: "tanstack", name: "TanStack Query", icon: SiReactquery, color: "text-rose-400" },
+  { id: "rtk", name: "Redux Toolkit", icon: SiRedux, color: "text-purple-400" },
+  { id: "zustand", name: "Zustand", icon: Boxes, color: "text-amber-300" },
+  { id: "mapbox", name: "Mapbox GL JS", icon: Map, color: "text-emerald-400" },
+  { id: "indexeddb", name: "IndexedDB & LRU", icon: HardDrive, color: "text-sky-300" },
+  { id: "rest", name: "REST APIs", icon: Workflow, color: "text-indigo-300" },
 ];
 
-// DevOps and tools
-export const devOpsSkills = [
-//   { id: 1, name: "Docker", icon: SiDocker, color: "text-blue-400" },
-//   { id: 2, name: "AWS", icon: FaAmazon, color: "text-orange-400" },
-  { id: 3, name: "Vercel", icon: SiVercel, color: "text-white" },
-  { id: 5, name: "Render", icon: SiRender, color: "text-purple-400" },
-  { id: 6, name: "Git", icon: SiGit, color: "text-orange-600" },
-  { id: 7, name: "GitHub", icon: SiGithub, color: "text-white" },
-  { id: 8, name: "Postman", icon: SiPostman, color: "text-orange-500" },
-  { id: 11, name: "Cypress", icon: SiCypress, color: "text-green-700" },
+export const architectureAndPerfSkills: SkillItem[] = [
+  { id: "split", name: "Code Splitting", icon: Split, color: "text-blue-300" },
+  { id: "lazy", name: "Lazy Loading", icon: Gauge, color: "text-emerald-400" },
+  { id: "virt", name: "Virtualization", icon: ListTree, color: "text-cyan-300" },
+  { id: "ssr", name: "SSR / SSG / ISR", icon: Globe, color: "text-violet-300" },
+  { id: "wcag", name: "WCAG & ARIA", icon: Accessibility, color: "text-emerald-300" },
+  { id: "kbd", name: "Keyboard Nav", icon: Keyboard, color: "text-slate-200" },
+  { id: "domain", name: "Domain Architecture", icon: Layers, color: "text-blue-400" },
+];
+
+export const backendAndToolsSkills: SkillItem[] = [
+  { id: "node", name: "Node.js", icon: SiNodedotjs, color: "text-green-400" },
+  { id: "express", name: "Express.js", icon: SiExpress, color: "text-white" },
+  { id: "s3", name: "Amazon S3", icon: CloudUpload, color: "text-orange-400" },
+  { id: "docker", name: "Docker", icon: Container, color: "text-sky-400" },
+  { id: "git", name: "Git", icon: SiGit, color: "text-orange-500" },
+  { id: "github", name: "GitHub", icon: SiGithub, color: "text-white" },
+  { id: "vercel", name: "Vercel", icon: SiVercel, color: "text-white" },
+  { id: "middleware", name: "Rate Limiting / APIs", icon: ShieldCheck, color: "text-emerald-400" },
+  { id: "storage", name: "Client Caching", icon: Database, color: "text-indigo-300" },
+  { id: "server", name: "Backend Services", icon: Server, color: "text-slate-300" },
 ];

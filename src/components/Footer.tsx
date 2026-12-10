@@ -8,33 +8,33 @@ const FooterSection = () => {
   return (
     <div className="w-full">
       <Footer
-        logo={<Code2 className="h-10 w-10" />}
-        brandName="Vishal Vishwakarma's Portfolio"
+        logo={<Code2 className="h-7 w-7 text-blue-400" aria-hidden="true" />}
+        brandName="Vishal Vishwakarma"
         socialLinks={[
           {
-            icon: <Mail className="h-5 w-5" />,
-            href: 'mailto:vishal.easy11@gmail.com',
-            label: "Mail",
+            icon: <Mail className="h-4 w-4" aria-hidden="true" />,
+            href: `mailto:${info.mail}`,
+            label: "Email",
           },
-
           {
-            icon: <FaGithub className="h-5 w-5" />,
+            icon: <FaGithub className="h-4 w-4" aria-hidden="true" />,
             href: info.github,
             label: "GitHub",
           },
           {
-            icon: <FaLinkedin className="h-5 w-5" />,
+            icon: <FaLinkedin className="h-4 w-4" aria-hidden="true" />,
             href: info.linkedin,
-            label: "Linkedin",
+            label: "LinkedIn",
           },
         ]}
         mainLinks={link}
         copyright={{
           text: `© ${new Date().getFullYear()} Vishal Vishwakarma`,
-          license: "All rights reserved",
+          license: "Frontend Engineer • Pune, India",
         }}
       />
     </div>
   );
 };
+
 export default FooterSection;
